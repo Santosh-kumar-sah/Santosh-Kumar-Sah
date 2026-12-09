@@ -40,7 +40,7 @@
 
 ## 🧠 About Me
 
-- 🎓 First-year **B.Tech CSE (AI & ML)** @ KIET Group of Institutions, Ghaziabad (2024-2028)
+- 🎓 Third-year **B.Tech CSE (AI & ML)** @ KIET Group of Institutions, Ghaziabad (2024-2028)
 - 💼 Full Stack Developer Intern @ **Bright Path Horizon**
 - ☁️ **AWS Solutions Architect Associate** certified
 - 🧩 **400+** problems solved on LeetCode
